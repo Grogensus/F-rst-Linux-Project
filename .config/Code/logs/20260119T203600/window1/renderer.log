@@ -1,0 +1,6 @@
+2026-01-19 20:36:06.190 [info] Started local extension host with pid 36848.
+2026-01-19 20:36:07.062 [info] Started initializing default profile extensions in extensions installation folder. file:///home/grogensus/.vscode/extensions
+2026-01-19 20:36:09.495 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/grogensus/.vscode/extensions
+2026-01-19 20:36:11.890 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-19 20:36:12.942 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-19 20:36:15.234 [info] [perf] Render performance baseline is 137ms

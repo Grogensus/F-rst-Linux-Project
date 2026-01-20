@@ -1,0 +1,9 @@
+2026-01-20 17:50:31.519 [info] Native locator: Refresh started
+2026-01-20 17:50:32.016 [info] Native locator: Refresh started
+2026-01-20 17:50:32.185 [info] > pyenv which python
+2026-01-20 17:50:32.185 [info] cwd: .
+2026-01-20 17:50:32.564 [info] Native locator: Refresh finished in 1027 ms
+2026-01-20 17:50:32.633 [info] Python interpreter path: /bin/python3
+2026-01-20 17:50:37.489 [info] Starting Pylance language server.
+2026-01-20 17:50:42.442 [info] Send text to terminal: /bin/python3 /home/grogensus/HalloHolaHelloMerhaba.py
+2026-01-20 17:51:31.392 [info] > conda info --json

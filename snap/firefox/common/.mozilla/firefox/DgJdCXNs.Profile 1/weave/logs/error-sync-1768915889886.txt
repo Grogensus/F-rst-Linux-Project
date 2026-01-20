@@ -1,0 +1,162 @@
+1768839481754	Sync.LogManager	DEBUG	Flushing file log
+1768839481758	Sync.LogManager	DEBUG	Log cleanup threshold time: 1767975481758
+1768839481759	Sync.LogManager	DEBUG	Done deleting files.
+1768839483648	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1768845470916	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:login
+1768845470916	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:login
+1768845470916	FirefoxAccounts	DEBUG	Webchannel is logging new a user in.
+1768845470917	FirefoxAccounts	DEBUG	storing info for services sync
+1768845470919	FirefoxAccounts	DEBUG	setSignedInUser - aborting any existing flows
+1768845470919	FirefoxAccounts	DEBUG	removing account data
+1768845470919	FirefoxAccounts	TRACE	starting write of json user data: null
+1768845470920	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1768845470921	FirefoxAccounts	TRACE	storage set finished clearing account data
+1768845470921	FirefoxAccounts	DEBUG	account data reset
+1768845470921	FirefoxAccounts	TRACE	StorageManager finalizing
+1768845470921	FirefoxAccounts	TRACE	StorageManager finalized
+1768845470922	FirefoxAccounts	TRACE	initializing new storage manager
+1768845470922	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices"]
+1768845470922	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices"]
+1768845470927	FirefoxAccounts	TRACE	finished write of json user data - took: 5
+1768845470928	FirefoxAccounts	DEBUG	writing secure storage: []
+1768845470929	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1768845470960	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1768845470960	FirefoxAccounts	TRACE	initializing of new storage manager done
+1768845470960	FirefoxAccounts	DEBUG	Notifying observers of fxaccounts:onlogin
+1768845470962	Sync.SyncAuthManager	DEBUG	observed fxaccounts:onlogin
+1768845470962	Sync.SyncAuthManager	INFO	Sync is not configured, so ignoring the notification
+1768845470972	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Initialized
+1768845470976	FirefoxAccounts	DEBUG	FxAccountsPush loading service
+1768845470976	FirefoxAccounts	DEBUG	FxAccountsPush initialized
+1768845470976	FirefoxAccounts	TRACE	FxAccountsPush registerPushEndpoint
+1768845470977	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768845470977	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768845470977	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768845470978	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768845470981	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768845470981	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768845470982	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768845470982	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768845471299	FirefoxAccounts	DEBUG	FxAccountsPush got subscription
+1768845471314	FirefoxAccounts	TRACE	Command queue observer created
+1768845471319	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1768845471319	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1768845471319	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1768845471319	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1768845471319	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1768845471320	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1768845471320	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1768845471320	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1768845471320	FirefoxAccounts	INFO	registering with available commands: []
+1768845471320	FirefoxAccounts	DEBUG	registering new device details
+1768845471364	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/account/device
+1768845471364	Services.Common.RESTRequest	DEBUG	POST Length: 459
+1768845471785	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/account/device 200
+1768845471786	Hawk	DEBUG	(Response) /account/device: code: 200 - Status text: 
+1768845471786	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -786
+1768845471787	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1768845471787	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices","device"]
+1768845471787	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices","device"]
+1768845471787	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1768845471787	FirefoxAccounts	DEBUG	Webchannel finished logging a user in.
+1768845471788	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1768845471788	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1768845471788	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1768845471788	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1768845471788	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1768845471788	FirefoxAccounts	INFO	Can't get keys; user is not verified
+1768845471788	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1768845471789	FirefoxAccounts	TRACE	finished write of json user data - took: 2
+1768845471789	FirefoxAccounts	DEBUG	writing secure storage: []
+1768845471789	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1768845471799	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1768846518026	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846518026	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846518026	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846518027	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846518028	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846518028	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846518029	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846518029	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846520495	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846520495	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846520495	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846520496	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846520496	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846520496	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846520497	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846520497	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846524759	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846524759	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846524759	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846524759	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846524790	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846524790	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846524790	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846524791	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846524804	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846524804	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846524804	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846524805	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846538857	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1768846538857	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1768846538857	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1768846538858	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1768846538858	Sync.RemoteTabs	INFO	Generating tab list with filter
+1768846538869	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1768846538870	Sync.Engine.Tabs	INFO	tabs storage db: database doesn't exist, but we weren't requested to create it
+1768846538870	Sync.Engine.Tabs	INFO	tabs storage could not open an existing database and hasn't been asked to create one
+1768846538871	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1768846548034	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846548034	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846548034	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846548035	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846548059	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846548059	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846548060	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846548061	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846548092	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768846548092	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768846548092	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768846548093	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768846657744	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1768846657744	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768846657748	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768846657765	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1768915887486	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1768915889869	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1768915889869	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1768915889872	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768915889878	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1768915889881	Sync.Service	DEBUG	User-Agent: Firefox/147.0.1 (Linux x86_64) FxSync/1.149.0.20260116152148.desktop
+1768915889881	Sync.Service	INFO	Starting sync at 2026-01-20 16:31:29 in browser session pDpd_53Ghq6v
+1768915889881	Sync.Service	DEBUG	In sync: should login.
+1768915889881	Sync.Service	INFO	User logged in successfully - verifying login.
+1768915889882	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768915889882	FirefoxAccounts	DEBUG	getOAuthToken enter
+1768915889882	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState finds that sync isn't configured
+1768915889882	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1768915889882	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1768915889882	Sync.Service	DEBUG	Fetching unlocked auth state returned error.login.reason.no_username
+1768915889883	Sync.ErrorHandler	ERROR	Sync encountered a login error
+1768915889883	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768915889883	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768915889885	Sync.Service	DEBUG	Exception calling WrappedLock: Error: Login failed: error.login.reason.no_username(resource://services-sync/service.sys.mjs:1060:15) JS Stack trace: onNotify@service.sys.mjs:1060:15
+1768915889885	FirefoxAccounts	ERROR	FxA rejecting with error UNVERIFIED_ACCOUNT, details: undefined
+1768915889885	Sync.Service	DEBUG	Not syncing: login returned false.
+1768915889885	FirefoxAccounts	ERROR	Background refresh of initial profile failed: Error: UNVERIFIED_ACCOUNT(resource://gre/modules/FxAccounts.sys.mjs:1411:18) JS Stack trace: _error@FxAccounts.sys.mjs:1411:18
+withSessionToken@FxAccounts.sys.mjs:838:18
+1768915889886	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1768915889886	FirefoxAccounts	DEBUG	getOAuthToken enter

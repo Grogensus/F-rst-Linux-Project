@@ -1,0 +1,30 @@
+2026-01-20 17:50:33.487 [info] Client: Pylance client (2025.10.4) started with python extension (2026.0.0)
+2026-01-20 17:50:35.112 [info] (60834): Server root directory: file:///home/grogensus/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist
+2026-01-20 17:50:35.114 [info] (60834): Pylance language server 2025.10.4 (pyright version 1.1.407, commit 906e40aa) starting
+2026-01-20 17:50:35.129 [info] (60834): Starting service instance "grogensus" for workspace "/home/grogensus"
+2026-01-20 17:50:37.374 [info] (60834): Loading background bundle file:///home/grogensus/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js into file:///home/grogensus...
+2026-01-20 17:50:37.729 [info] (60834): Starting Mcp server id:5188 ...
+2026-01-20 17:50:37.923 [info] (60834): FG(grogensus): Setting environmentName for service "grogensus": "3.12.3 (global)"
+2026-01-20 17:50:37.931 [info] (60834): FG(grogensus): Setting pythonPath for service "grogensus": "/bin/python3"
+2026-01-20 17:50:37.935 [info] (60834): FG(grogensus): No include entries specified; assuming /home/grogensus
+2026-01-20 17:50:37.939 [info] (60834): FG(grogensus): Auto-excluding **/node_modules
+2026-01-20 17:50:37.942 [info] (60834): FG(grogensus): Auto-excluding **/__pycache__
+2026-01-20 17:50:37.943 [info] (60834): FG(grogensus): Auto-excluding **/.*
+2026-01-20 17:50:38.115 [info] (60834): FG(grogensus): Assuming Python version 3.12.3.final.0
+2026-01-20 17:50:38.467 [info] (60834): FG(grogensus): Skipping recursive symlink "file:///home/grogensus/snap/code/current" -> "file:///home/grogensus/snap/code/219"
+2026-01-20 17:50:38.486 [info] (60834): FG(grogensus): Skipping recursive symlink "file:///home/grogensus/snap/firefox/current" -> "file:///home/grogensus/snap/firefox/7672"
+2026-01-20 17:50:38.499 [info] (60834): FG(grogensus): Skipping recursive symlink "file:///home/grogensus/snap/firmware-updater/current" -> "file:///home/grogensus/snap/firmware-updater/210"
+2026-01-20 17:50:38.508 [info] (60834): FG(grogensus): Skipping recursive symlink "file:///home/grogensus/snap/snapd-desktop-integration/current" -> "file:///home/grogensus/snap/snapd-desktop-integration/315"
+2026-01-20 17:50:38.518 [info] (60834): FG(grogensus): Found 1 source file
+2026-01-20 17:50:38.693 [info] (60834): Settings have not changed. Skipping update.
+2026-01-20 17:50:43.214 [info] (60834): PQ(grogensus): Priority queue background worker(2) root directory: file:///home/grogensus/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist
+2026-01-20 17:50:43.223 [info] (60834): PQ(grogensus): Priority queue background worker(2) started
+2026-01-20 17:50:43.884 [info] (60834): IDX(grogensus): Indexer background runner(3) root directory: file:///home/grogensus/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist (index)
+2026-01-20 17:50:43.886 [info] (60834): IDX(grogensus): Indexing(3) started
+2026-01-20 17:50:45.079 [info] (60834): BG(grogensus): Loaded external background bundle file:///home/grogensus/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js. 
+2026-01-20 17:50:46.948 [info] (60834): IDX(grogensus): Long operation: scan packages file:///home/grogensus (2644ms)
+2026-01-20 17:50:46.949 [info] (60834): IDX(grogensus): scanned(3) 89 files over 1 exec env
+2026-01-20 17:50:49.924 [info] (60834): IDX(grogensus): Long operation: index execution environment file:///home/grogensus (2405ms)
+2026-01-20 17:50:49.959 [info] (60834): IDX(grogensus): Long operation: index packages file:///home/grogensus (2464ms)
+2026-01-20 17:50:49.960 [info] (60834): IDX(grogensus): indexed(3) 89 files over 1 exec env
+2026-01-20 17:50:50.058 [info] (60834): IDX(grogensus): Indexing finished(3).

@@ -1,0 +1,24 @@
+2026-01-20 17:50:31.606 [info] Starting Python Locator /home/grogensus/.vscode/extensions/ms-python.python-2026.0.0-linux-x64/python-env-tools/bin/pet server
+2026-01-20 17:50:32.252 [info] Discovered env: /bin/python3
+2026-01-20 17:50:32.271 [info] Discovered env: /usr/bin/python3
+2026-01-20 17:50:32.281 [info] Locator Conda took 270.386479ms
+2026-01-20 17:50:32.284 [info] Locator Homebrew took 179.98µs
+2026-01-20 17:50:32.458 [info] Locator LinuxGlobal took 412.591816ms
+2026-01-20 17:50:32.536 [info] Locator PipEnv took 36.317µs
+2026-01-20 17:50:32.537 [info] Locator Pixi took 31.736µs
+2026-01-20 17:50:32.538 [info] Locator Poetry took 4.171703ms
+2026-01-20 17:50:32.540 [info] Locator PyEnv took 9.58896ms
+2026-01-20 17:50:32.540 [info] Locator Uv took 66.676µs
+2026-01-20 17:50:32.541 [info] Locator Venv took 55.841µs
+2026-01-20 17:50:32.541 [info] Locator VirtualEnv took 1.958959ms
+2026-01-20 17:50:32.541 [info] Locator VirtualEnvWrapper took 502.76µs
+2026-01-20 17:50:32.542 [info] Locator GlobalVirtualEnvs took 162.985µs
+2026-01-20 17:50:32.542 [info] Locator Locators took 445.557133ms
+2026-01-20 17:50:32.542 [info] Locator Path took 678.953379ms
+2026-01-20 17:50:32.542 [info] Locator Workspaces took 82.996133ms
+2026-01-20 17:50:32.543 [info] Refresh completed in 680ms
+2026-01-20 17:50:32.631 [info] Resolved Python Environment /bin/python3
+2026-01-20 17:52:07.900 [info] Resolved Python Environment /bin/python3
+2026-01-20 17:53:01.486 [info] Resolved Python Environment /bin/python3
+2026-01-20 17:54:37.949 [info] Resolved Python Environment /bin/python3
+2026-01-20 17:55:53.038 [info] Resolved Python Environment /bin/python3

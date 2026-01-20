@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="libreoffice-writer.desktop" score="5" last-seen="1768916968"/>
+    <application id="transmission-gtk.desktop" score="0" last-seen="0"/>
+    <application id="update-manager.desktop" score="45.5" last-seen="1768555411"/>
+    <application id="org.gnome.Nautilus.desktop" score="0" last-seen="1768916014"/>
+    <application id="code_code.desktop" score="45.5" last-seen="1768846560"/>
+    <application id="gnome-initial-setup.desktop" score="72" last-seen="1768919469"/>
+    <application id="org.gnome.Terminal.desktop" score="14259" last-seen="1768920163"/>
+    <application id="firefox_firefox.desktop" score="434.5" last-seen="1768919309"/>
+    <application id="org.gnome.baobab.desktop" score="13" last-seen="1768843512"/>
+    <application id="yelp.desktop" score="2" last-seen="1768916920"/>
+    <application id="org.gnome.Rhythmbox3.desktop" score="13.5" last-seen="1768844137"/>
+    <application id="gnome-power-panel.desktop" score="0" last-seen="0"/>
+    <application id="org.gnome.Settings.desktop" score="13" last-seen="1768832428"/>
+  </context>
+</application-state>

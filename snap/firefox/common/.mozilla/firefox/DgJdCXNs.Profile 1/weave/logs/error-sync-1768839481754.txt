@@ -1,0 +1,95 @@
+1768832792339	FirefoxAccounts	TRACE	initializing new storage manager
+1768832792339	FirefoxAccounts	TRACE	starting fetch of json user data
+1768832792564	FirefoxAccounts	TRACE	initializing of new storage manager done
+1768832794245	FirefoxAccounts	DEBUG	FxAccountsWebChannel registered: account_updates with origin https://accounts.firefox.com
+1768833851093	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1768833851093	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1768833851094	FirefoxAccounts	DEBUG	fxa_status received
+1768833851095	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth_webchannel_v1, pairing=false
+1768833855553	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1768833855553	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1768833855554	FirefoxAccounts	DEBUG	fxa_status received
+1768833855554	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1768833856328	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1768833856328	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1768833856328	FirefoxAccounts	DEBUG	fxa_status received
+1768833856328	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1768833856742	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1768833856743	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1768833856743	FirefoxAccounts	DEBUG	fxa_status received
+1768833856743	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth_webchannel_v1, pairing=false
+1768833857757	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1768833857757	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1768833857757	FirefoxAccounts	DEBUG	fxa_status received
+1768833857757	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1768833858316	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1768833858316	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1768833858316	FirefoxAccounts	DEBUG	fxa_status received
+1768833858316	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1768833871095	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:can_link_account
+1768833871095	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:can_link_account
+1768833871100	FirefoxAccounts	DEBUG	FxAccountsWebChannel response: {"command":"fxaccounts:can_link_account","messageId":"17688338710954","data":{"ok":true}}
+1768833880583	Sync.Status	INFO	Resetting Status.
+1768833880583	Sync.Status	DEBUG	Status.service: undefined => success.status_ok
+1768833880584	Sync.SyncScheduler	TRACE	Setting SyncScheduler policy values to defaults.
+1768833880584	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768833880585	Sync.Status	DEBUG	Status.login: success.login => error.login.reason.no_username
+1768833880585	Sync.Status	DEBUG	Status.service: success.status_ok => service.client_not_configured
+1768833880585	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1768833880586	Sync.Service	INFO	Loading Weave 1.149.0
+1768833880587	Sync.Engine.Clients	DEBUG	Engine constructed
+1768833880588	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1768833880756	Sync.Engine.Addons	DEBUG	Engine constructed
+1768833880885	Sync.Engine.Addons	DEBUG	SyncEngine initialized: addons
+1768833880907	Sync.AddonsReconciler	DEBUG	No data seen in loaded file: addonsreconciler
+1768833880910	Sync.Engine.Passwords	DEBUG	Engine constructed
+1768833881022	Sync.Engine.Passwords	DEBUG	SyncEngine initialized: passwords
+1768833881024	Sync.Engine.Prefs	DEBUG	Engine constructed
+1768833881033	Sync.Engine.Prefs	DEBUG	SyncEngine initialized: prefs
+1768833881037	Sync.Engine.Bookmarks	DEBUG	Engine constructed
+1768833881039	Sync.Engine.Bookmarks	DEBUG	SyncEngine initialized: bookmarks
+1768833881041	Sync.Engine.Forms	DEBUG	Engine constructed
+1768833881042	Sync.Engine.Forms	DEBUG	SyncEngine initialized: forms
+1768833881045	Sync.Engine.History	DEBUG	Engine constructed
+1768833881046	Sync.Engine.History	DEBUG	SyncEngine initialized: history
+1768833881050	Sync.Engine.Tabs	DEBUG	Engine constructed
+1768833881051	Sync.Engine.Tabs	DEBUG	SyncEngine initialized: tabs
+1768833881060	Sync.Engine.Tabs	INFO	Got a bridged engine!
+1768833881062	Sync.Engine.CreditCards	DEBUG	Engine constructed
+1768833881063	Sync.Engine.CreditCards	DEBUG	SyncEngine initialized: creditcards
+1768833881065	Sync.Engine.Extension-Storage	DEBUG	Engine constructed
+1768833881066	Sync.Engine.Extension-Storage	DEBUG	SyncEngine initialized: extension-storage
+1768833881072	Sync.Engine.Tabs	DEBUG	webext storage db: opening database
+1768833881072	Sync.Engine.Tabs	DEBUG	webext storage db: checking if initialization is necessary
+1768833881073	Sync.Engine.Tabs	DEBUG	webext storage db: preparing
+1768833881246	Sync.Engine.Tabs	DEBUG	webext storage db: initializing new database
+1768833881246	Sync.Engine.Extension-Storage	DEBUG	Creating schema
+1768833881246	Sync.Engine.Tabs	DEBUG	webext storage db: finishing writable database open
+1768833881247	Sync.Engine.Tabs	DEBUG	webext storage db: database open successful
+1768833881260	Sync.Engine.Extension-Storage	INFO	Got a bridged engine!
+1768833881261	Sync.Service	INFO	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0
+1768833881264	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1768833881264	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1768833881264	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1768835103824	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1768835103824	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768835103827	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768835103833	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1768839479336	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1768839481726	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1768839481726	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1768839481731	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768839481737	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1768839481745	Sync.Service	DEBUG	User-Agent: Firefox/147.0.1 (Linux x86_64) FxSync/1.149.0.20260116152148.desktop
+1768839481749	Sync.Service	INFO	Starting sync at 2026-01-19 19:18:01 in browser session pDpd_53Ghq6v
+1768839481749	Sync.Service	DEBUG	In sync: should login.
+1768839481750	Sync.Service	INFO	User logged in successfully - verifying login.
+1768839481751	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState has no FxA user
+1768839481751	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1768839481751	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1768839481751	Sync.Service	DEBUG	Fetching unlocked auth state returned error.login.reason.no_username
+1768839481751	Sync.ErrorHandler	ERROR	Sync encountered a login error
+1768839481751	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768839481751	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1768839481752	Sync.Service	DEBUG	Exception calling WrappedLock: Error: Login failed: error.login.reason.no_username(resource://services-sync/service.sys.mjs:1060:15) JS Stack trace: onNotify@service.sys.mjs:1060:15
+1768839481753	Sync.Service	DEBUG	Not syncing: login returned false.

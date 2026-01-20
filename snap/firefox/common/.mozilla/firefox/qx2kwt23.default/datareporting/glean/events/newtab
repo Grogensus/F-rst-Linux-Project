@@ -1,0 +1,9 @@
+{"timestamp":7153386,"category":"newtab","name":"opened","extra":{"newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","source":"about:home","window_inner_height":"620","window_inner_width":"1300","glean_timestamp":"1767276453456"}}
+{"timestamp":7153507,"category":"topsites","name":"impression","extra":{"newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","position":"0","is_sponsored":"false","glean_timestamp":"1767276453582"}}
+{"timestamp":7153517,"category":"topsites","name":"impression","extra":{"position":"1","is_sponsored":"false","newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","glean_timestamp":"1767276453588"}}
+{"timestamp":7153521,"category":"topsites","name":"impression","extra":{"is_sponsored":"false","position":"2","newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","glean_timestamp":"1767276453592"}}
+{"timestamp":7153523,"category":"topsites","name":"impression","extra":{"position":"3","glean_timestamp":"1767276453594","newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","is_sponsored":"false"}}
+{"timestamp":7153528,"category":"topsites","name":"impression","extra":{"newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","position":"4","glean_timestamp":"1767276453598","is_sponsored":"false"}}
+{"timestamp":7153529,"category":"topsites","name":"impression","extra":{"newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","position":"5","is_sponsored":"false","glean_timestamp":"1767276453599"}}
+{"timestamp":7153531,"category":"topsites","name":"impression","extra":{"newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","position":"6","glean_timestamp":"1767276453601","is_sponsored":"false"}}
+{"timestamp":7153537,"category":"topsites","name":"impression","extra":{"newtab_visit_id":"{e392ce97-d095-4305-b6d8-469b8b96c1be}","glean_timestamp":"1767276453607","is_sponsored":"false","position":"7"}}
